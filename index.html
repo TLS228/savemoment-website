@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>СейвМомент — игры на заказ по вашим историям</title>
+<meta name="description" content="Превратим ваши фотографии и воспоминания в подарок — визуальную новеллу или пиксельное приключение на 20–30 минут.">
+<link rel="stylesheet" href="style.css">
+<script defer src="assets/fflate.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="heart" viewBox="0 0 13 12"><path fill="#ff88ac" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5v-1H4V9H3V8H2V7H1V6H0V2h1Z"/><path fill="#fff" d="M2 2h2v1H3v1H2z"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M8 5h8q4 0 5 6l1 6q0 4-4 2l-3-3H9l-3 3q-4 2-4-2l1-6q1-6 5-6Z M6 11h4m-2-2v4m7-1h.1m2.8-2.5h.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+</svg>
+<main>
+<section class="hero" id="home">
+<header class="wrap"><a class="brand" href="#home"><svg><use href="#heart"/></svg><b>Сейв<span>Момент</span></b></a>
+<nav id="menu"><a href="#formats">Форматы игр</a><a href="#process">Как это работает</a><a href="#faq">Вопросы</a></nav>
+<button class="outline" data-start>Обсудить игру <svg><use href="#arrow"/></svg></button>
+<button id="burger" aria-controls="menu" aria-label="Меню" aria-expanded="false">☰</button></header>
+<div class="wrap intro">
+<div class="eyebrow"><i></i> Персональные игры на заказ</div>
+<h1>Ваша история<br><span>в видеоигре</span></h1>
+<p>Превратим ваши фото и воспоминания в игру на&nbsp;20–30 минут. В главных ролях — вы и ваши близкие.</p>
+<div class="actions"><button class="primary" data-start><svg><use href="#pad"/></svg>Создать игру</button><a href="#formats">Выбрать формат <svg><use href="#arrow"/></svg></a></div>
+</div>
+<button id="sound" aria-label="Включить музыку" aria-pressed="false" title="Включить музыку"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="waves" d="m16 10 5 5m0-5-5 5"/></svg></button>
+</section>
+<section class="wrap block" id="formats">
+<h2><i></i> Два формата игры <i></i></h2>
+<div class="cards">
+<article><img src="assets/novel.png" alt="Пара на скамейке у моря в стиле визуальной новеллы"><div><h3>Визуальная новелла</h3><p>Вы выбираете реплики, а сцены сменяют друг друга, как в кино. Помните, о чём вы говорили в тот вечер у моря?</p><button data-start="1">Выбрать новеллу <svg><use href="#arrow"/></svg></button></div></article>
+<article><img src="assets/pixel.png" alt="Пиксельные герои и рыжий кот на набережной"><div><h3>Пиксельное приключение</h3><p>Вы управляете героем и исследуете знакомые места. Загляните в любимое кафе и проследите, куда вас приведёт тот самый рыжий кот.</p><button data-start="2">Выбрать приключение <svg><use href="#arrow"/></svg></button></div></article>
+</div>
+</section>
+<section class="wrap block" id="process"><h2>Как это работает</h2>
+<ol><li><h3>Ваша история</h3><p>Расскажите, для кого игра. Вспомните пару ярких моментов, любимые места и шутки, которые поймёте только вы.</p></li>
+<li><h3>Герои и сцены</h3><p>По фотографиям создадим узнаваемых персонажей. Соберём воспоминания в сюжет и согласуем с вами диалоги.</p></li>
+<li><h3>Игра в подарок</h3><p>Вы пройдёте игру первыми и подскажете, что поправить. После этого останется выбрать момент и вручить подарок.</p></li></ol></section>
+<section class="wrap block" id="faq"><h2>Частые вопросы</h2>
+<details><summary>Нужно ли писать сценарий?</summary><p>Достаточно рассказать историю своими словами. Мы предложим порядок сцен, напишем диалоги и придумаем, как обыграть ваши воспоминания.</p></details>
+<details><summary>Как вы перенесёте человека в игру?</summary><p>Понадобятся фотографии, где хорошо видны лицо, причёска и привычная одежда. По ним создадим рисованного или пиксельного героя. Можно добавить и питомца.</p></details>
+<details><summary>Можно сделать игру про друзей или семью?</summary><p>Да. Например, можно заново прожить поездку с друзьями, собрать семейные истории к юбилею или устроить квест по двору, где вы выросли.</p></details>
+<details><summary>Как вы используете нейросети?</summary><p>С помощью нейросетей мы создаём иллюстрации, пишем диалоги и код. Вы помогаете нам проверить детали, чтобы герои говорили и поступали так, как вы их помните.</p></details>
+<details><summary>Сколько стоит игра и когда она будет готова?</summary><p>Цена и сроки зависят от формата, количества героев и сцен. Обсудим их до начала разработки. На прохождение самой игры закладываем 20–30 минут.</p></details>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#home"><svg><use href="#heart"/></svg><b>Сейв<span>Момент</span></b></a><button class="primary" data-start>Создать игру <svg><use href="#arrow"/></svg></button></footer>
+<dialog aria-labelledby="title"><button id="close" aria-label="Закрыть">×</button><h3 id="title">Расскажите об игре</h3>
+<form><label>Формат<select id="type"><option>Пока не определились</option><option>Визуальная новелла</option><option>Пиксельное приключение</option></select></label>
+<label>Для кого и по какому поводу?<input required maxlength="180" placeholder="Например, для друга к 25-летию"></label>
+<label>Что хочется вспомнить?<textarea required maxlength="4000" rows="4" placeholder="Где всё началось, кто был рядом и что произошло?"></textarea></label>
+<section class="people"><h4>Кто будет в игре?</h4>
+<small>Добавьте отдельный портрет каждого героя. Лучше всего подойдут фото без фильтров, где хорошо видно лицо. Можно добавить ещё и снимок в полный рост.</small>
+<div id="heroes"></div>
+<button type="button" id="addHero">＋ Добавить ещё героя</button></section>
+<small>В ZIP попадут анкета, промпт и оригиналы фотографий. Используйте снимки, которыми можно делиться. Всё останется на вашем устройстве до передачи архива.</small>
+<button class="primary">Скачать анкету с фото</button><output aria-live="polite"></output></form></dialog>
+<template id="heroCard">
+<fieldset>
+<legend></legend>
+<label>Имя или прозвище<input class="name" required maxlength="70" placeholder="Например, Лиза"></label>
+<label>Особые приметы и роль в истории<input class="notes" maxlength="400" placeholder="Моя девушка, веснушки, носит берёт"></label>
+<div class="photos"></div>
+<label class="upload">＋ Добавить фото<input type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" multiple></label>
+<small>От 1 до 5 фото · до 15 МБ каждое</small>
+<div class="error" role="alert"></div>
+<button type="button" class="remove">Убрать героя</button>
+</fieldset></template>
+</body></html>

@@ -1,0 +1,19 @@
+# В репозиторий по умолчанию попадают только файлы сайта.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/app.js
+!/style.css
+!/build.mjs
+!/assets/
+/assets/*
+!/assets/fflate.js
+!/assets/fflate.txt
+!/assets/manrope*.woff2
+!/assets/unbounded*.woff2
+!/assets/manrope.txt
+!/assets/unbounded.txt
+!/assets/sky.png
+!/assets/novel.png
+!/assets/pixel.png
